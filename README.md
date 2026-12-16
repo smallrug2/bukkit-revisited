@@ -57,7 +57,7 @@ leaky.bukkit.org are historical links from 2014 and may no longer resolve.)
 - **License: GPLv3 (`LICENCE.txt`), unchanged as the license requires.**
   This fork — like any lawful fork — stays GPLv3, so anyone may use, study,
   share, and further fork it under the same terms.
-- **Fork maintenance & audit:** smallrug2, with audit work by Muse Spark.
+- **Fork maintenance & audit:** smallrug2.
   New work only; no claim on the original code.
 - Not affiliated with or endorsed by the original Bukkit project, SpigotMC,
   or Mojang. Not an official Bukkit release.
